@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pt
+*.pth
+outputs/
+data/*.csv
+data/ModelNet10/
+figures/
+.env
+*.egg-info/
+dist/
+build/
